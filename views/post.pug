@@ -1,0 +1,10 @@
+mixin post(post)
+    li#posts
+        span.profile
+            img(src="/" + post.profilepic, alt=post.name)
+        span.author= post.name
+        |  &mdash;&nbsp;
+        span.date= post.date
+        | &nbsp;
+        span.reply= post.reply
+        p= post.message

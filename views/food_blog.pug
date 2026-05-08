@@ -1,0 +1,24 @@
+include post.pug
+
+doctype html
+html(lang="en")
+    head
+        title Food Blog
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="stylesheet", href="/css/styles.css")
+        link(href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap", rel="stylesheet")
+    body
+        aside#leftside
+        aside#rightside
+        #container
+            include header.pug
+            main
+                include photos.pug
+                h2
+                    span comments
+                section#blogposts
+                    ul
+                        each post in posts
+                            +post(post)
+            include footer.pug
